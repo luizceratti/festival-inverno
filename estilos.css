@@ -1,0 +1,473 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Georgia, "Times New Roman", serif;
+    background: linear-gradient(180deg, #021428 0%, #0a2d5c 50%, #041e42 100%);
+    color: #000000;
+    line-height: 1.6;
+    min-height: 100vh;
+}
+
+.cabecalho {
+    text-align: center;
+    padding: 2rem 1rem 1rem;
+    border-bottom: 3px solid #ff0606;
+}
+
+.cabecalho h1 {
+    font-size: 2rem;
+    color: #ffffff;
+    letter-spacing: 0.05em;
+}
+
+.cabecalho h1::after {
+    content: "";
+    display: block;
+    width: 48px;
+    height: 4px;
+    background: #da291c;
+    margin: 0.5rem auto 0;
+}
+
+.cabecalho p {
+    color: #7eb8e8;
+    margin-top: 0.5rem;
+}
+
+main {
+    max-width: 720px;
+    margin: 0 auto;
+    padding: 0 1rem 2rem;
+}
+
+.intro {
+    text-align: center;
+    margin-bottom: 1.5rem;
+}
+
+.intro h2 {
+    font-size: 1.35rem;
+    font-weight: normal;
+    color: #b8dcff;
+}
+
+.intro p {
+    color: #6ba3d4;
+    font-size: 0.95rem;
+}
+
+.imagem-centro {
+    margin: 0 auto 2rem;
+    text-align: center;
+}
+
+.imagem-centro img {
+    width: 100%;
+    max-width: 640px;
+    height: auto;
+    border-radius: 8px;
+    border: 2px solid #1a4d7a;
+    box-shadow: 0 8px 40px rgba(2, 20, 60, 0.8), 0 0 0 1px rgba(218, 41, 28, 0.15);
+    display: block;
+    margin: 0 auto;
+}
+
+.imagem-centro figcaption {
+    margin-top: 0.75rem;
+    font-size: 0.85rem;
+    color: #5a8fb8;
+    font-style: italic;
+}
+
+.servicos {
+    text-align: center;
+}
+
+.servicos h3 {
+    font-size: 1.1rem;
+    font-weight: normal;
+    color: #da291c;
+    margin-bottom: 0.75rem;
+}
+
+.servicos ul {
+    list-style: none;
+    margin-bottom: 1.5rem;
+}
+
+.servicos li {
+    padding: 0.25rem 0;
+    color: #c5e0f5;
+}
+
+.servicos li::before {
+    content: "✦ ";
+    color: #da291c;
+}
+
+.botao {
+    display: inline-block;
+    padding: 0.65rem 1.5rem;
+    background: #da291c;
+    color: #ffffff;
+    text-decoration: none;
+    border-radius: 4px;
+    font-weight: bold;
+    font-size: 0.9rem;
+    border: 1px solid #b81f14;
+}
+
+.botao:hover {
+    background: #e83528;
+}
+
+.botoes-principais {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 0.75rem;
+    margin-bottom: 2rem;
+}
+
+.botao-amarelo {
+    background: #e8c547;
+    color: #021428;
+    border: 1px solid #c9a227;
+}
+
+.botao-amarelo:hover {
+    background: #f5d76e;
+}
+
+.rodape {
+    margin-top: 2rem;
+    padding: 2rem 1rem 1.25rem;
+    background: rgba(2, 20, 40, 0.6);
+    border-top: 1px solid #1a4d7a;
+}
+
+.rodape-conteudo {
+    max-width: 720px;
+    margin: 0 auto 1.25rem;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1.25rem;
+}
+
+.rodape-marca {
+    display: flex;
+    flex-direction: column;
+    text-align: left;
+}
+
+.rodape-marca strong {
+    color: #ffffff;
+    font-size: 0.95rem;
+}
+
+.rodape-marca span {
+    font-size: 0.8rem;
+    color: #6ba3d4;
+}
+
+.rodape-contatos {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1.5rem;
+}
+
+.rodape-info {
+    color: #c5e0f5;
+    font-size: 0.9rem;
+}
+
+.rodape-rotulo {
+    display: block;
+    font-size: 0.7rem;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    color: #da291c;
+    margin-bottom: 0.15rem;
+}
+
+.botao-contato {
+    font-size: 0.85rem;
+    padding: 0.5rem 1.25rem;
+    white-space: nowrap;
+}
+
+.rodape-copy {
+    text-align: center;
+    font-size: 0.75rem;
+    color: #4a7a9e;
+    padding-top: 1rem;
+    border-top: 1px solid #1a4d7a;
+    max-width: 720px;
+    margin: 0 auto;
+}
+
+.pagina-suporte {
+    max-width: 720px;
+    margin: 0 auto;
+    padding: 0 1rem 2rem;
+}
+
+.suporte-intro {
+    text-align: center;
+    margin-bottom: 2rem;
+}
+
+.suporte-intro h2 {
+    font-size: 1.35rem;
+    font-weight: normal;
+    color: #b8dcff;
+    margin-bottom: 0.5rem;
+}
+
+.suporte-intro p {
+    color: #6ba3d4;
+    font-size: 0.95rem;
+}
+
+.suporte-cards {
+    display: grid;
+    gap: 1rem;
+    margin-bottom: 2rem;
+}
+
+.suporte-card {
+    padding: 1.25rem;
+    background: rgba(10, 45, 92, 0.5);
+    border: 1px solid #1a4d7a;
+    border-radius: 6px;
+    border-left: 3px solid #da291c;
+}
+
+.suporte-card h3 {
+    color: #da291c;
+    font-size: 1rem;
+    font-weight: normal;
+    margin-bottom: 0.35rem;
+}
+
+.suporte-card p {
+    font-size: 0.85rem;
+    color: #6ba3d4;
+    margin-bottom: 0.5rem;
+}
+
+.suporte-card p:last-child {
+    color: #e8f4fc;
+    font-size: 0.95rem;
+}
+
+.suporte-formulario {
+    padding: 1.5rem;
+    background: rgba(2, 20, 40, 0.5);
+    border: 1px solid #1a4d7a;
+    border-radius: 6px;
+    margin-bottom: 1.5rem;
+}
+
+.suporte-formulario h3 {
+    color: #b8dcff;
+    font-size: 1.1rem;
+    font-weight: normal;
+    margin-bottom: 1rem;
+    text-align: center;
+}
+
+.suporte-formulario label {
+    display: block;
+    font-size: 0.85rem;
+    color: #7eb8e8;
+    margin-bottom: 0.25rem;
+}
+
+.suporte-formulario input,
+.suporte-formulario textarea {
+    width: 100%;
+    padding: 0.6rem;
+    margin-bottom: 1rem;
+    border: 1px solid #1a4d7a;
+    border-radius: 4px;
+    background: #021428;
+    color: #e8f4fc;
+    font-family: inherit;
+    font-size: 0.9rem;
+}
+
+.suporte-formulario button {
+    display: block;
+    margin: 0 auto;
+    border: none;
+    cursor: pointer;
+}
+
+.form-ok {
+    text-align: center;
+    margin-top: 1rem;
+    color: #b8dcff;
+    font-size: 0.9rem;
+}
+
+.suporte-voltar {
+    text-align: center;
+}
+
+.suporte-voltar a {
+    color: #7eb8e8;
+    text-decoration: none;
+    font-size: 0.9rem;
+}
+
+.suporte-voltar a:hover {
+    color: #ffffff;
+}
+
+
+.pagina-hoteis {
+    max-width: 960px;
+}
+
+.hoteis-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1rem;
+    margin-bottom: 2rem;
+}
+
+.hotel-card {
+    background: #ffee00;
+    border: 1px solid #1a4d7a;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 6px 24px rgba(2, 20, 60, 0.6);
+    transition: transform 0.2s;
+}
+
+.hotel-card:hover {
+    transform: translateY(-4px);
+}
+
+.hotel-card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    display: block;
+}
+
+.hotel-card-info {
+    padding: 1rem;
+    text-align: center;
+}
+
+.hotel-card-info h3 {
+    font-size: 1rem;
+    font-weight: normal;
+    color: #ff0800;
+    margin-bottom: 0.35rem;
+}
+
+.hotel-card-info p {
+    font-size: 0.8rem;
+    color: #000000;
+    line-height: 1.4;
+}
+
+.hoteis-voltar {
+    text-align: center;
+}
+
+.hoteis-voltar a {
+    color: #ff0000;
+    text-decoration: none;
+    font-size: 0.9rem;
+}
+
+.hoteis-voltar a:hover {
+    color: #ffffff;
+}
+
+/* Atendimento personalizado */
+
+.pagina-atendimento {
+    max-width: 720px;
+    margin: 0 auto;
+    padding: 0 1rem 2rem;
+}
+
+.pagina-atendimento h2 {
+    text-align: center;
+    font-size: 1.35rem;
+    font-weight: normal;
+    color: #b8dcff;
+    margin-bottom: 1.5rem;
+}
+
+.pagina-atendimento form {
+    padding: 1.5rem;
+    background: rgba(2, 20, 40, 0.5);
+    border: 1px solid #1a4d7a;
+    border-radius: 6px;
+    margin-bottom: 1rem;
+}
+
+.pagina-atendimento form p {
+    margin-bottom: 1rem;
+    color: #7eb8e8;
+    font-size: 0.9rem;
+}
+
+.pagina-atendimento input {
+    display: block;
+    width: 100%;
+    margin-top: 0.25rem;
+    padding: 0.6rem;
+    border: 1px solid #1a4d7a;
+    border-radius: 4px;
+    background: #021428;
+    color: #e8f4fc;
+    font-family: inherit;
+    font-size: 0.9rem;
+}
+
+.pagina-atendimento button {
+    display: block;
+    margin: 0 auto;
+    border: none;
+    cursor: pointer;
+}
+
+.pagina-atendimento #confirmado {
+    display: none;
+    text-align: center;
+    margin-bottom: 1rem;
+    padding: 1rem;
+    background: rgba(10, 45, 92, 0.4);
+    border: 1px solid #1a4d7a;
+    border-radius: 6px;
+    color: #b8dcff;
+    font-size: 0.9rem;
+}
+
+.pagina-atendimento #confirmado:target {
+    display: block;
+}
+
+.pagina-atendimento a {
+    color: #7eb8e8;
+    text-decoration: none;
+    font-size: 0.9rem;
+}
+
+.pagina-atendimento a:hover {
+    color: #ffffff;
+}
+
